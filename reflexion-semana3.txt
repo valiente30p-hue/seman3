@@ -1,0 +1,13 @@
+Mantener un registro de cambios con Git es fundamental
+porque asegura orden y transparencia en el desarrollo de software. 
+Cada commit guarda una instantánea del proyecto, indicando qué se modificó,
+quién lo hizo y cuándo, lo que facilita la trazabilidad. 
+Esta práctica permite revertir errores y regresar a versiones estables 
+sin perder el trabajo acumulado. Además, favorece la colaboración 
+entre varios desarrolladores, evitando que se sobrescriban cambios
+y garantizando que todos trabajen de forma sincronizada. 
+Las ramas ofrecen un espacio seguro para probar nuevas funciones
+sin afectar la versión principal. Los mensajes de commit funcionan 
+como documentación técnica, explicando el propósito de cada modificación.
+En conjunto, Git aporta seguridad, integridad y eficiencia, 
+convirtiéndose en una herramienta esencial para proyectos de cualquier tamaño.

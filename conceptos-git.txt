@@ -1,0 +1,16 @@
+repositorio: 
+Un repositorio es, en esencia, un lugar donde se guarda y organiza información, 
+objetos o archivos para su conservación y uso posterior. 
+En el ámbito digital, se refiere especialmente a un espacio donde se almacenan proyectos, 
+documentos o datos,como ocurre con GitHub en programación. 
+
+commit
+Un commit en Git es una “instantánea” del proyecto en un momento específico: 
+registra los cambios realizados en los archivos y los guarda en el historial del repositorio con un mensaje descriptivo, autor y fecha. 
+Es la base del control de versiones porque permite seguir, revertir y comprender modificaciones en el código.
+
+push
+El concepto de push en Git se refiere a la acción de enviar los cambios 
+confirmados (commits) desde tu repositorio local hacia un repositorio
+ remoto (por ejemplo, GitHub, GitLab o Bitbucket).** Es el paso que 
+ sincroniza tu trabajo con el servidor para que otros colaboradores puedan acceder a las actualizaciones.
